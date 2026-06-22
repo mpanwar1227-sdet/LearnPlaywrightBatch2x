@@ -10,4 +10,3 @@ if true {
 
 console.log(x); 
 
-//console.log(x); 
